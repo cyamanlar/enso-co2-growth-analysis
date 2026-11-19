@@ -1,0 +1,5 @@
+condition,Pr_condition,Pr_Gp_t+9_positive
+El Nino (RONI >= 0.5),0.245,0.706
+Neutral,0.48,0.472
+La Nina (RONI <= -0.5),0.275,0.25
+unconditional,1.0,0.47

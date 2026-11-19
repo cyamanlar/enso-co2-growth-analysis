@@ -1,0 +1,6 @@
+,RMSE,skill_vs_persistence,skill_vs_climatology
+Persistence,0.6884,0.0,-0.2022
+Climatology,0.5726,0.1682,0.0
+AR (G′ only),0.5525,0.1975,0.0352
+Ridge,0.5088,0.2609,0.1114
+Random forest,0.5095,0.2599,0.1102

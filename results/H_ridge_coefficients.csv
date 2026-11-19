@@ -1,0 +1,15 @@
+,std_coef
+g0,0.25
+roni_lag0,-0.025
+roni_lag1,0.109
+roni_lag2,0.112
+roni_lag3,0.051
+roni_lag4,-0.016
+roni_lag5,-0.026
+roni_lag6,0.031
+roni_lag7,0.057
+roni_lag8,0.041
+roni_lag9,-0.039
+roni_lag10,0.005
+roni_lag11,0.006
+roni_lag12,-0.109
