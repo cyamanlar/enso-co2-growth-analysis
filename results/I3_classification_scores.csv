@@ -1,0 +1,5 @@
+,BS,BSS,AUC
+Climatology,0.1619,0.0151,0.5427
+Markov chain,0.1135,0.3096,0.7955
+Logistic regression,0.0822,0.4999,0.933
+Gradient boosting,0.0838,0.4905,0.9249

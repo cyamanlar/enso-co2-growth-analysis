@@ -1,0 +1,5 @@
+,heldout_loglik
+"Gaussian (parametric, MoM)",-0.8991
+"Gaussian mixture, 2 comp.",-0.8968
+"Gaussian mixture, 3 comp.",-0.9001
+Kernel density (Silverman bw),-0.8902
